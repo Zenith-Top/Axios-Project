@@ -1,0 +1,257 @@
+{
+  "posts": [
+    {
+      "id": "3705",
+      "firstname": "Chinonso",
+      "lastname": "Paul",
+      "email": "chipaul@gmail.com",
+      "phonenumber": "0969856",
+      "password": "12345"
+    },
+    {
+      "id": "9da9",
+      "firstname": "Sarah",
+      "lastname": "Kelechi",
+      "email": "sarahkelechi@gmail.com",
+      "phonenumber": "756885",
+      "password": "45736987"
+    },
+    {
+      "id": "443d",
+      "firstname": "Sarah",
+      "lastname": "Kelechi",
+      "email": "sarahkelechi@gmail.com",
+      "phonenumber": "756885",
+      "password": "45736987"
+    },
+    {
+      "id": "b447",
+      "firstName": "Chima",
+      "lastName": "Nwaugo",
+      "email": "chimanwaugo@gmail.com",
+      "phoneNumber": "56788990",
+      "address": "Owerri",
+      "password": "123456"
+    },
+    {
+      "id": "ec53",
+      "firstName": "Chima",
+      "lastName": "Nwaugo",
+      "email": "chimanwaugo@gmail.com",
+      "phoneNumber": "56788990",
+      "address": "Owerri",
+      "password": "123456"
+    },
+    {
+      "id": "b925",
+      "firstname": "srarah",
+      "lastname": "leah",
+      "email": "er@jgjk",
+      "phonenumber": "08978",
+      "password": "12345"
+    },
+    {
+      "id": "f79f",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "1cd8",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "ee2f",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "3572",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "201d",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "3232",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "2c66",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "a6fd",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "1d5b",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "f546",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "8a7b",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "698e",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "6d6f",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "7930",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "2a54",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "4302",
+      "username": "Rachel Orji",
+      "password": "12345"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "Nwaugo Chima",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "username": "Donnell Rejoice",
+      "password": "789101"
+    },
+    {
+      "id": "db68",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "7a96",
+      "username": "Adaobi Peace",
+      "password": "53546245"
+    },
+    {
+      "id": "29f2",
+      "username": "Ifeanyi Victor",
+      "password": "00000000"
+    },
+    {
+      "id": "ee20",
+      "username": "Rachel Onuohai",
+      "password": "77777"
+    },
+    {
+      "id": "3be2",
+      "username": "Nwaugo Chima",
+      "password": "123456"
+    },
+    {
+      "id": "54a7",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "7fd3",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "cbc3",
+      "username": "Rachel Orji",
+      "password": "12345"
+    },
+    {
+      "id": "69b5",
+      "username": "Nwaugo Chima",
+      "password": "123456"
+    },
+    {
+      "id": "17ee",
+      "username": "Nwaugo Chima",
+      "password": "123456"
+    },
+    {
+      "id": "8f3b",
+      "username": "vincent@gmail.com",
+      "password": "vincent"
+    },
+    {
+      "id": "7964",
+      "username": "Nwaugo Chima ",
+      "password": "123456"
+    }
+  ],
+  "students": [
+    {
+      "id": "1",
+      "name": "Chima Nwaugo",
+      "email": "chimanwaugo@gmail.com",
+      "course": "Fullstack",
+      "rank": "4th"
+    },
+    {
+      "id": "2",
+      "name": "Sarah Kelechi",
+      "email": "sarahkelechi@gmail.com",
+      "course": "Fullstack",
+      "rank": "2nd"
+    },
+    {
+      "id": "3",
+      "name": "Donnell Rejoice",
+      "email": "donrejoice@gmail.com",
+      "course": "Web Dev",
+      "rank": "5th"
+    },
+    {
+      "id": "4",
+      "name": "Rachel Orji",
+      "email": "rachaelorji@gmail.com",
+      "course": "App Dev",
+      "rank": "4th"
+    },
+    {
+      "id": "5",
+      "name": "Adaobi Peace",
+      "email": "peaceada@gmail.com",
+      "course": "Fullstack",
+      "rank": "7th"
+    },
+    {
+      "id": "6",
+      "name": "Ifeanyi Victor",
+      "email": "victorifeanyi@gmail.com",
+      "course": "Web Dev",
+      "rank": "4th"
+    },
+    {
+      "id": "7",
+      "name": "Uche John-Silver",
+      "email": "johnsilver@gmail.com",
+      "course": "App Dev",
+      "rank": "2nd"
+    }
+  ]
+}

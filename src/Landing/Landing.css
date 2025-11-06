@@ -1,0 +1,99 @@
+.landingcon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url(../assets/Home1.jpg) no-repeat center/cover;
+  backdrop-filter: blur(40px);
+}
+
+.landingcard {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 1000px;
+  height: 600px;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(30px);
+  border: 1p solid rgba(183, 183, 183, 0.2);
+  border-radius: 2em;
+  overflow: hidden;
+  margin: 0 3em;
+}
+
+.landingcard .landingimg {
+  background: url(../assets/Home3.jpg) no-repeat center;
+  background-size: cover;
+}
+
+.landingimg img {
+  width: 700px;
+}
+
+.landingcard .text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  margin: 0 30px;
+}
+
+/* .landingcard .text {
+  width: 450 px;
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  border-radius: 15px;
+  padding: 30px 40px;
+} */
+
+.text h1 {
+  font-size: 40px;
+}
+
+.text p {
+  font-size: 20px;
+  margin: 30px 0 30px 0;
+}
+
+.text .btns {
+  width: 100%;
+  height: 45px;
+  background: #fff;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 10px;
+  text-align: center;
+  transition: 0.5s ease-in-out;
+}
+
+.btns .btn1 {
+  margin-bottom: 10px;
+}
+
+.btns .btn2 {
+  margin-top: 10px;
+}
+
+.btns a {
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 16px;
+  /* color: #000; */
+  font-weight: bold;
+}
+
+.btns:hover {
+  background: transparent;
+  border: 1px solid rgba(245, 237, 237, 0.932);
+  color: #fff;
+  transform: translateY(-5px);
+}
+
+.btns a:hover {
+  color: #fff;
+}
