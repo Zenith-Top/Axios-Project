@@ -129,6 +129,14 @@
       "id": "4302",
       "username": "Rachel Orji",
       "password": "12345"
+    },
+    {
+      "id": "7b84",
+      "firstname": "flourish",
+      "lastname": "Kelechi-Orisa",
+      "email": "sommykesh07@gmail.com",
+      "phonenumber": "081482651110",
+      "password": "zenith"
     }
   ],
   "users": [
@@ -201,6 +209,16 @@
       "id": "7964",
       "username": "Nwaugo Chima ",
       "password": "123456"
+    },
+    {
+      "id": "3546",
+      "username": "Nwaugo Chima",
+      "password": "123456"
+    },
+    {
+      "id": "383a",
+      "username": "sommykesh07@gmail.com",
+      "password": "zenith"
     }
   ],
   "students": [
@@ -252,6 +270,13 @@
       "email": "johnsilver@gmail.com",
       "course": "App Dev",
       "rank": "2nd"
+    },
+    {
+      "id": "8",
+      "name": "Kelechi Somto",
+      "email": "somkel@gmail.com",
+      "course": "App Dev",
+      "rank": "1st"
     }
   ]
 }

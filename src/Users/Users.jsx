@@ -59,7 +59,7 @@ const Users = () => {
                     <td>{student.email}</td>
                     <td>{student.course}</td>
                     <td>{student.rank}</td>
-                    <td>
+                    <td align="center">
                       <button
                         className="action-btn"
                         onClick={() => navigate(`/viewStudent/${student.id}`)}
@@ -83,7 +83,7 @@ const Users = () => {
                 ))
               ) : (
                 <tr>
-                  <td>
+                  <td colSpan={6} align="center">
                     <h2>No Users Found</h2>
                   </td>
                 </tr>
